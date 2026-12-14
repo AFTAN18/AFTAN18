@@ -1,18 +1,110 @@
-# 💫 About Me:
-👯 I’m looking to collaborate on<br>AI/ML projects, full-stack AI apps, IoT + Cloud integrations, and startup-oriented tech products<br><br>🤝 I’m looking for help with<br>Scaling AI products, real-time prediction systems, deployment (cloud + mobile apps), and monetization strategies<br><br>🌱 I’m currently learning<br>Advanced Python, Machine Learning, System Design, Full-stack AI development, and real-time data systems<br><br>💬 Ask me about<br>AI/ML projects, data analytics, ESP32 + IoT systems, startup ideas, and building portfolio-ready projects
+<!-- HEADER BANNER -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:18181B,100:27272A&height=210&section=header&text=AFTAN%20FAIZ&fontSize=56&fontColor=FAFAFA&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%E2%80%A2%20Full-Stack%20Systems%20%E2%80%A2%20IoT%20Builder&descAlignY=58&descSize=16&descColor=A1A1AA&animation=fadeIn" alt="Aftan Faiz Header" />
+</div>
 
+<!-- ANIMATED TYPING SUBTITLE -->
+<div align="center">
+  <a href="https://github.com/AFTAN18">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=E4E4E7&center=true&vCenter=true&width=650&lines=3rd-Year+AI+%26+ML+Undergrad+%40+SIMATS+Engineering;Building+End-to-End+ML+Pipelines+%26+Full-Stack+Apps;IEEE+IEMENTech+2026+Published+Researcher;ESP32+%2F+IoT+Telemetry+%26+Cloud+Deployments" alt="Typing SVG" />
+  </a>
+</div>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aftanfaiz/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aftanfaiz@gmail.com) 
+<br/>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AFTAN18&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AFTAN18&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AFTAN18&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<!-- SOCIAL & PROFILE BADGES -->
+<div align="center">
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=FAFAFA" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/your-handle">
+    <img src="https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&logo=linkedin&logoColor=FAFAFA" alt="LinkedIn" />
+  </a>
+  <a href="https://your-portfolio-url.com">
+    <img src="https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&logo=vercel&logoColor=FAFAFA" alt="Portfolio" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=AFTAN18&style=for-the-badge&color=27272A&label=VIEWS" alt="Profile Views" />
+</div>
+
+<br/>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=AFTAN18&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### `// SELECTED SYSTEMS`
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AFTAN18/am-capstone"><strong>AM Capstone</strong></a>
+      <br/>
+      <sub><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Supabase</code></sub>
+      <br/><br/>
+      Traffic forecasting and stability analysis platform. Fits ARX difference equations (OLS, Yule-Walker, RLS) and runs Z-transform pole-zero stability checks over 40,575 hourly I-94 interstate records.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AFTAN18/farmzy"><strong>Farmzy</strong></a>
+      <br/>
+      <sub><code>ESP32/ESP8266</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code></sub>
+      <br/><br/>
+      IoT smart agriculture and direct-to-buyer platform pairing live sensor telemetry (ThingSpeak, DHT11, soil moisture, gas, LDR, pump relays) with an ML backend (Linear Regression, Naïve Bayes, K-Means, PCA).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AFTAN18/fundmeup"><strong>FundMeUp</strong></a>
+      <br/>
+      <sub><code>Solidity</code> <code>Ethereum</code> <code>IPFS</code> <code>React</code> <code>Node.js</code></sub>
+      <br/><br/>
+      Blockchain-based, AI-verified milestone scholarship platform built on a custom <code>ScholarshipPool</code> smart contract and Pinata IPFS. Published and presented at <strong>IEEE IEMENTech 2026</strong>.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AFTAN18/NYAVERIS-AI"><strong>NYAVERIS-AI</strong></a>
+      <br/>
+      <sub><code>TypeScript</code> <code>React</code> <code>Vercel</code> <code>Cloud Run</code></sub>
+      <br/><br/>
+      Full-stack AI web application engineered and shipped for rapid-prototyping hackathon delivery.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+### `// TECH STACK`
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,react,fastapi,nodejs,postgres,supabase,tensorflow,sklearn,matlab,arduino,docker,vercel,gcp&perline=8&theme=dark" alt="Tech Stack" />
+</div>
+
+<br/>
+
+---
+
+### `// GITHUB TELEMETRY`
+
+<!-- ACTIVITY GRAPH -->
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AFTAN18&bg_color=0D1117&color=E4E4E7&line=A1A1AA&point=FAFAFA&area=true&area_color=27272A&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph" />
+</div>
+
+<br/>
+
+<!-- STATS & STREAK CARDS -->
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=AFTAN18&show_icons=true&bg_color=0D1117&title_color=FAFAFA&text_color=A1A1AA&icon_color=E4E4E7&border_color=27272A&hide_rank=false" alt="GitHub Stats" />
+  <img height="170em" src="https://streak-stats.demolab.com?user=AFTAN18&background=0D1117&border=27272A&stroke=27272A&ring=FAFAFA&fire=E4E4E7&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=A1A1AA&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AFTAN18&layout=compact&bg_color=0D1117&title_color=FAFAFA&text_color=A1A1AA&border_color=27272A" alt="Top Languages" />
+</div>
+
+<br/>
+
+<!-- FOOTER BANNER -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:27272A,50:18181B,100:09090B&height=100&section=footer" alt="Footer" />
+</div>
